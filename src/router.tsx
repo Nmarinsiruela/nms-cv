@@ -17,7 +17,11 @@ const indexRoute = createRoute({
 // Add new pages here (e.g. a /projects/$name detail page) and register them in the tree.
 const routeTree = rootRoute.addChildren([indexRoute])
 
-export const router = createRouter({ routeTree, defaultPreload: 'intent' })
+export const router = createRouter({
+  routeTree,
+  basepath: import.meta.env.BASE_URL,
+  defaultPreload: 'intent',
+})
 
 declare module '@tanstack/react-router' {
   interface Register {
