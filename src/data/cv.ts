@@ -34,10 +34,11 @@ export const cv: CV = {
       location: 'Remote',
       start: '2023-04',
       highlights: [
+        'Helped to build the Canvas integration on LTI 1.3, with grade passback and just-in-time user provisioning and enrolment',
         'Created a core utility to handle critical areas',
         'Improved the backend, pruning years of outdated code',
       ],
-      tech: ['React', 'TypeScript', 'JavaScript', 'Express'],
+      tech: ['React', 'TypeScript', 'JavaScript', 'Express', 'LTI 1.3'],
     },
     {
       company: 'Insendi Spain',
