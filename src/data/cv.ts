@@ -10,7 +10,7 @@ export const cv: CV = {
     name: 'Néstor Marín Siruela',
     title: 'Senior Software Engineer',
     summary:
-      'Senior Software Engineer with more than seven years at Insendi building web applications with React, TypeScript and Node.js. Telecommunications Engineer, based in Gran Canaria, with a growing interest in software architecture and AI-assisted development.',
+      'Senior Software Engineer with more than seven years of experience building web applications with React, TypeScript and Node.js. Telecommunications Engineer, based in Gran Canaria, with a growing interest in software architecture and AI-assisted development.',
     location: 'Valsequillo, Gran Canaria, España',
     email: 'nmarinsiruela@gmail.com',
     phone: '', // (optional, leave empty to hide)
@@ -37,6 +37,7 @@ export const cv: CV = {
         'Helped to build the Canvas integration on LTI 1.3, with grade passback and just-in-time user provisioning and enrolment',
         'Created a core utility to handle critical areas',
         'Improved the backend, pruning years of outdated code',
+        'Helped at improving the general testing to increase the reliability of the CI/CD deployment',
       ],
       tech: ['React', 'TypeScript', 'JavaScript', 'Express', 'LTI 1.3'],
     },
@@ -47,7 +48,7 @@ export const cv: CV = {
       start: '2019-03',
       end: '2023-04',
       highlights: [
-        'Managed to update the outdated Rich Text Editor',
+        'Managed to update the outdated Rich Text Editor of the LMS',
         'Worked on improving the start-up code into a more suitable state',
       ],
       tech: ['React', 'JavaScript', 'Express'],
@@ -58,7 +59,7 @@ export const cv: CV = {
       location: 'In-person / Remote',
       start: '2018-05',
       end: '2018-09',
-      highlights: ['Handled talks with Product Managers and survived the attempt'],
+      highlights: ['Handled talks with Product Managers as a junior with successful outcomes'],
       tech: ['React', 'Java', 'React Native'],
     },
     {
@@ -99,13 +100,13 @@ export const cv: CV = {
     { category: 'Cloud', items: ['Amazon Web Services (AWS)'] },
     {
       category: 'Other',
-      items: ['Git', 'Claude Code', 'JMeter', 'Machine Learning', 'Jupyter'],
+      items: ['Git', 'Claude Code', 'Machine Learning', 'Jupyter'],
     },
   ],
 
   github: {
     username: 'Nmarinsiruela',
-    featuredRepos: ['continental-webapp', 'lista-compra'], // e.g. ['RC-Front', 'continental-webapp', 'SittingPlan']
+    featuredRepos: ['continental-webapp', 'mahjong-webapp', 'lista-compra'], // e.g. ['RC-Front', 'continental-webapp', 'SittingPlan']
     maxRepos: 6,
   },
 
